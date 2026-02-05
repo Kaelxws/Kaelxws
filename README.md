@@ -2,6 +2,10 @@ Hi, I'm Mikael.
 
 I'm studying front-end development and focusing on learning by building projects.
 
+![HTML](https://img.shields.io/badge/HTML-000000?style=flat&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-000000?style=flat&logo=css3&logoColor=blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript)
+
 ## About me
 - Front-end student
 - Currently working with HTML and CSS
